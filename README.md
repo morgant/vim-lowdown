@@ -39,4 +39,4 @@ _TBD_
 
 ## LICENSE
 
-_TBD_
+Released under the [MIT license](LICENSE).
