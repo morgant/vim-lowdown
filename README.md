@@ -6,7 +6,8 @@ by Morgan Aldridge <morgant@makkintosshu.com>
 
 A Vim command for previewing Markdown files via [lowdown(1)](https://kristaps.bsd.lv/lowdown/).
 
-It provides a `:Lowdown<Preview>` Vim command, equivalent to (see [lowdown(1)
+It provides a `:Lowdown<Preview>` Vim command which previews the current
+Markdown document, equivalent to the following (see [lowdown(1)
 usage](https://kristaps.bsd.lv/lowdown/#usage)):
 
 ```
@@ -35,7 +36,7 @@ cp {,${HOME}/.vim/}ftplugin/markdown/lowdown.vim
 
 ## CHANGELOG
 
-_TBD_
+See [CHANGELOG.md](CHANGELOG.md) for detailed version history.
 
 ## LICENSE
 
